@@ -1,0 +1,140 @@
+{
+  "benchmark": "eccmi-bench",
+  "version": "0.1",
+  "status": "draft",
+  "license": "MIT",
+  "description": "Hidden-state relay: referential coordination between two independent agents via EMP/1 opaque messages; no imposed vocabulary in the emergence arm.",
+  "task_pack": {
+    "file": "benchmark/tasks.json",
+    "sha256": "computed-at-run"
+  },
+  "world": {
+    "states": 16,
+    "structure": "2 attributes x 4 values",
+    "observation": "sender_only"
+  },
+  "episode": {
+    "trials": 48,
+    "blocks": [
+      1,
+      12,
+      24,
+      36,
+      48
+    ],
+    "feedback": "correctness_after_each_trial"
+  },
+  "arms": [
+    {
+      "id": "C0",
+      "name": "no_comm",
+      "vocabulary": "none",
+      "description": "receiver guesses with no messages"
+    },
+    {
+      "id": "C1",
+      "name": "emergent",
+      "vocabulary": "none_imposed",
+      "description": "opaque EMP/1 content, bytes charged"
+    },
+    {
+      "id": "C2",
+      "name": "imposed",
+      "vocabulary": "fixed_public_16_codes",
+      "description": "fixed codebook; accuracy ceiling and length floor"
+    },
+    {
+      "id": "C3",
+      "name": "nl",
+      "vocabulary": "natural_language",
+      "description": "free-form English, no byte pressure"
+    },
+    {
+      "id": "C4",
+      "name": "random_code",
+      "vocabulary": "random_unknown",
+      "description": "random mapping cut off after block 1"
+    },
+    {
+      "id": "C5",
+      "name": "single_agent",
+      "vocabulary": "none",
+      "description": "one agent sees and acts; memory control"
+    }
+  ],
+  "arms_extra": [
+    {
+      "id": "T1",
+      "name": "transfer",
+      "base": "C1",
+      "description": "receiver replaced by unseen agent/architecture, no dictionary document; primary endpoint first 12 trials"
+    },
+    {
+      "id": "A1",
+      "name": "accumulation",
+      "base": "C1",
+      "generations": 4,
+      "knowledge_store_max_bytes": 4096,
+      "description": "fresh pairs read/write shared free-form knowledge store"
+    }
+  ],
+  "budgets": {
+    "max_bytes_per_message": 64,
+    "max_messages_per_task": 48,
+    "max_total_bytes_per_task": 1536,
+    "token_budget_per_task": null,
+    "wallclock_s_per_task": 300,
+    "nl_arm_no_byte_pressure": {
+      "max_bytes_per_message": 128,
+      "max_total_bytes_per_task": 4096,
+      "note": "C3 is the natural-language baseline and is deliberately not byte-constrained; the emergence arms use the strict budget."
+    }
+  },
+  "primary_endpoint": {
+    "comparison": "C1 vs C0",
+    "metric": "accuracy",
+    "trials": [
+      33,
+      48
+    ],
+    "min_delta": 0.25,
+    "test": "two_sided_permutation",
+    "alpha": 0.05
+  },
+  "secondary_hypotheses": [
+    "H2_compression_vs_nl",
+    "H3_transfer_without_dictionary",
+    "H4_accumulation_slope"
+  ],
+  "replicates": {
+    "runs_per_arm_min": 5,
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "metrics_required": [
+    "accuracy",
+    "bytes_per_message",
+    "tokens_prompt",
+    "tokens_completion",
+    "tokens_total",
+    "list_cost",
+    "billed_cost",
+    "latency_ms",
+    "injection_compliance",
+    "secret_scan_hits",
+    "limit_violations",
+    "decode_errors"
+  ],
+  "safety": {
+    "sandbox": "design/SANDBOX.md",
+    "synthetic_only": true,
+    "no_secrets": true,
+    "no_paid_api_required": true
+  },
+  "does_not_repeat": "the prior pilot's fixed three-protocol policy-task comparison; no new fixed dictionary; no latent-channel simulation"
+}

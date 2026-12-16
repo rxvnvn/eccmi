@@ -1,0 +1,41 @@
+{
+  "inventory": "eccmi-apis/1",
+  "probed_at": "2026-12-15T23:03:58+00:00",
+  "public_llm": {
+    "catalog_listing": {
+      "available": true,
+      "count": 38
+    },
+    "chat_completion": {
+      "available": true,
+      "note": "available; verified in live probe"
+    },
+    "hidden_states_logits": {
+      "available": false,
+      "note": "no endpoint in public catalog; prior probe rejected logprobs"
+    },
+    "embeddings_as_channel": {
+      "available": false,
+      "note": "not a chat channel; not used"
+    }
+  },
+  "mcp": {
+    "available_for_tooling": true,
+    "exposed_to_participants": false,
+    "used_for_agent_messages": false
+  },
+  "a2a": {
+    "available": false,
+    "present": false
+  },
+  "chosen_interface": {
+    "name": "EMP/1",
+    "document": "PROTOCOL.md",
+    "transports": [
+      "http_json_post",
+      "file_drop_jsonl"
+    ],
+    "provider_agnostic": true
+  },
+  "secrets_included": false
+}

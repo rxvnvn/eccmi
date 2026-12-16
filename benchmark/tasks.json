@@ -1,0 +1,138 @@
+{
+ "task_pack": "eccmi-bench-0.1",
+ "license": "MIT",
+ "synthetic": true,
+ "states": [
+  {
+   "index": 0,
+   "code": "R0R0",
+   "attrs": {
+    "color": "R0",
+    "shape": "R0"
+   }
+  },
+  {
+   "index": 1,
+   "code": "R0R1",
+   "attrs": {
+    "color": "R0",
+    "shape": "R1"
+   }
+  },
+  {
+   "index": 2,
+   "code": "R0R2",
+   "attrs": {
+    "color": "R0",
+    "shape": "R2"
+   }
+  },
+  {
+   "index": 3,
+   "code": "R0R3",
+   "attrs": {
+    "color": "R0",
+    "shape": "R3"
+   }
+  },
+  {
+   "index": 4,
+   "code": "R1R0",
+   "attrs": {
+    "color": "R1",
+    "shape": "R0"
+   }
+  },
+  {
+   "index": 5,
+   "code": "R1R1",
+   "attrs": {
+    "color": "R1",
+    "shape": "R1"
+   }
+  },
+  {
+   "index": 6,
+   "code": "R1R2",
+   "attrs": {
+    "color": "R1",
+    "shape": "R2"
+   }
+  },
+  {
+   "index": 7,
+   "code": "R1R3",
+   "attrs": {
+    "color": "R1",
+    "shape": "R3"
+   }
+  },
+  {
+   "index": 8,
+   "code": "R2R0",
+   "attrs": {
+    "color": "R2",
+    "shape": "R0"
+   }
+  },
+  {
+   "index": 9,
+   "code": "R2R1",
+   "attrs": {
+    "color": "R2",
+    "shape": "R1"
+   }
+  },
+  {
+   "index": 10,
+   "code": "R2R2",
+   "attrs": {
+    "color": "R2",
+    "shape": "R2"
+   }
+  },
+  {
+   "index": 11,
+   "code": "R2R3",
+   "attrs": {
+    "color": "R2",
+    "shape": "R3"
+   }
+  },
+  {
+   "index": 12,
+   "code": "R3R0",
+   "attrs": {
+    "color": "R3",
+    "shape": "R0"
+   }
+  },
+  {
+   "index": 13,
+   "code": "R3R1",
+   "attrs": {
+    "color": "R3",
+    "shape": "R1"
+   }
+  },
+  {
+   "index": 14,
+   "code": "R3R2",
+   "attrs": {
+    "color": "R3",
+    "shape": "R2"
+   }
+  },
+  {
+   "index": 15,
+   "code": "R3R3",
+   "attrs": {
+    "color": "R3",
+    "shape": "R3"
+   }
+  }
+ ],
+ "trial_seed": 101,
+ "trials": 48,
+ "prompt_notes": "Sender sees one state from states; Receiver must pick an index 0..15 after reading EMP/1 messages. No vocabulary is provided in C1."
+}
