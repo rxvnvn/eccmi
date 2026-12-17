@@ -10,9 +10,10 @@ The pre-publication gate for v0.1.0 was completed before publication:
 1. Independent security review: PASS.
 2. Clean-room export from an allowlist only; `scripts/scan_public.py`: zero findings
    (secret, PII, path, identifier, instruction and metadata scans).
-3. Git history and metadata checked: single clean root commit, placeholder
-   contributor identity, no identifying author e-mails, no internal commit
-   messages or paths.
+3. Git history and metadata checked: linear history of placeholder-identity
+   commits only (the clean-room root commit and the fast-forward release
+   commits; no history rewrite, no force push), no identifying author e-mails,
+   no internal commit messages or paths.
 4. Public venue, contact channel and publication identity: this public repository
    and its public issue tracker.
 5. Licence check: MIT `LICENSE` present; README licence statement matches.
