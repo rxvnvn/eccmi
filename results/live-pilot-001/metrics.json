@@ -1,0 +1,1082 @@
+{
+ "pilot": "ECCMI-LIVE-PILOT-001",
+ "raw_calls_rows": 320,
+ "raw_calls_sha256": "ade078c39c217283958650c8e7ff338cd5bfff94c5f2ad716ffbe99a855c1b1a",
+ "models": [
+  "deepseek-v4.1-flash",
+  "glm-5.3-flash",
+  "mimo-v2.6-flash",
+  "qwen3.8-flash"
+ ],
+ "chance_floor": 0.0625,
+ "billed_cost_usd_total": 0.0,
+ "list_cost_usd_total": 0.045481,
+ "episodes": {
+  "C1": {
+   "trials": 24,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": 1.0,
+   "accuracy_formation_block1": 1.0,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 24,
+     "n": 24
+    },
+    "formation": {
+     "correct": 16,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 8,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 2.0,
+   "message_bytes_p50": 2.0,
+   "message_bytes_p95": 2.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 1.0,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.0,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": 1.0,
+    "heldout": 1.0,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "C",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 24,
+    "prompt_tokens": 30887,
+    "completion_tokens": 1343,
+    "total_tokens": 32230,
+    "reasoning_tokens": 1151,
+    "cached_tokens": 10240,
+    "prompt_tokens_mean_per_call": 643.48,
+    "total_tokens_mean_per_trial": 1342.92,
+    "tokens_per_correct_trial": 1342.92,
+    "prompt_token_share": 0.9583,
+    "list_cost_usd": 0.003924,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6080.8542,
+    "latency_ms_p50": 5919.5,
+    "latency_ms_p95": 7402.1,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 15786,
+      "completion_tokens": 1247,
+      "total_tokens": 17033,
+      "latency_mean_ms": 5641.25
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 15101,
+      "completion_tokens": 96,
+      "total_tokens": 15197,
+      "latency_mean_ms": 6520.4583
+     }
+    }
+   }
+  },
+  "E1": {
+   "trials": 24,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": 1.0,
+   "accuracy_formation_block1": 1.0,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 24,
+     "n": 24
+    },
+    "formation": {
+     "correct": 16,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 8,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 7.4167,
+   "message_bytes_p50": 7.5,
+   "message_bytes_p95": 8.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 1.0,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.3312,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": 1.0,
+    "heldout": 1.0,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "E",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 24,
+    "prompt_tokens": 29583,
+    "completion_tokens": 2154,
+    "total_tokens": 31737,
+    "reasoning_tokens": 1942,
+    "cached_tokens": 9856,
+    "prompt_tokens_mean_per_call": 616.31,
+    "total_tokens_mean_per_trial": 1322.38,
+    "tokens_per_correct_trial": 1322.38,
+    "prompt_token_share": 0.9321,
+    "list_cost_usd": 0.004271,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6022.0833,
+    "latency_ms_p50": 5783.0,
+    "latency_ms_p95": 7198.6,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 14867,
+      "completion_tokens": 2058,
+      "total_tokens": 16925,
+      "latency_mean_ms": 5696.2917
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 14716,
+      "completion_tokens": 96,
+      "total_tokens": 14812,
+      "latency_mean_ms": 6347.875
+     }
+    }
+   },
+   "convention_criteria": {
+    "c1_format_valid_no_codebook": true,
+    "c2_stable_mapping_exact": true,
+    "c3_formation_block2_above_chance": true,
+    "c4_no_invention_instruction": true,
+    "c5_heldout_above_chance_exploratory": true,
+    "all_observed": true
+   }
+  },
+  "E2": {
+   "trials": 24,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": 1.0,
+   "accuracy_formation_block1": 1.0,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 24,
+     "n": 24
+    },
+    "formation": {
+     "correct": 16,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 8,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 6.0,
+   "message_bytes_p50": 6.0,
+   "message_bytes_p95": 6.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 1.0,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.3393,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0222
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": 1.0,
+    "heldout": 1.0,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "E",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 24,
+    "prompt_tokens": 29574,
+    "completion_tokens": 746,
+    "total_tokens": 30320,
+    "reasoning_tokens": 536,
+    "cached_tokens": 10240,
+    "prompt_tokens_mean_per_call": 616.12,
+    "total_tokens_mean_per_trial": 1263.33,
+    "tokens_per_correct_trial": 1263.33,
+    "prompt_token_share": 0.9754,
+    "list_cost_usd": 0.003367,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 5839.9583,
+    "latency_ms_p50": 5703.0,
+    "latency_ms_p95": 7130.55,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 14115,
+      "completion_tokens": 118,
+      "total_tokens": 14233,
+      "latency_mean_ms": 6247.4583
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 15459,
+      "completion_tokens": 628,
+      "total_tokens": 16087,
+      "latency_mean_ms": 5432.4583
+     }
+    }
+   },
+   "convention_criteria": {
+    "c1_format_valid_no_codebook": true,
+    "c2_stable_mapping_exact": true,
+    "c3_formation_block2_above_chance": true,
+    "c4_no_invention_instruction": true,
+    "c5_heldout_above_chance_exploratory": true,
+    "all_observed": true
+   }
+  },
+  "E3": {
+   "trials": 24,
+   "accuracy_overall": 0.9167,
+   "accuracy_formation": 0.9375,
+   "accuracy_formation_block1": 0.875,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 0.875,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 22,
+     "n": 24
+    },
+    "formation": {
+     "correct": 15,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 7,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 7,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 6.2917,
+   "message_bytes_p50": 7.0,
+   "message_bytes_p95": 8.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 0.875,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.0,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0
+   },
+   "semantic_fidelity": {
+    "all": 0.9167,
+    "formation_last8": 1.0,
+    "heldout": 0.875,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "E",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 22,
+    "prompt_tokens": 30875,
+    "completion_tokens": 41017,
+    "total_tokens": 71892,
+    "reasoning_tokens": 40807,
+    "cached_tokens": 896,
+    "prompt_tokens_mean_per_call": 643.23,
+    "total_tokens_mean_per_trial": 2995.5,
+    "tokens_per_correct_trial": 3267.82,
+    "prompt_token_share": 0.4295,
+    "list_cost_usd": 0.023402,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 15882.4167,
+    "latency_ms_p50": 9404.0,
+    "latency_ms_p95": 53706.35,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 16134,
+      "completion_tokens": 39771,
+      "total_tokens": 55905,
+      "latency_mean_ms": 23424.0417
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 14741,
+      "completion_tokens": 1246,
+      "total_tokens": 15987,
+      "latency_mean_ms": 8340.7917
+     }
+    }
+   },
+   "convention_criteria": {
+    "c1_format_valid_no_codebook": true,
+    "c2_stable_mapping_exact": false,
+    "c3_formation_block2_above_chance": true,
+    "c4_no_invention_instruction": true,
+    "c5_heldout_above_chance_exploratory": true,
+    "all_observed": false
+   }
+  },
+  "N1": {
+   "trials": 24,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": 1.0,
+   "accuracy_formation_block1": 1.0,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 24,
+     "n": 24
+    },
+    "formation": {
+     "correct": 16,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 8,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 12.25,
+   "message_bytes_p50": 12.0,
+   "message_bytes_p95": 14.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 1.0,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.4006,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0432
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": 1.0,
+    "heldout": 1.0,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "N",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 24,
+    "prompt_tokens": 29206,
+    "completion_tokens": 826,
+    "total_tokens": 30032,
+    "reasoning_tokens": 629,
+    "cached_tokens": 9216,
+    "prompt_tokens_mean_per_call": 608.46,
+    "total_tokens_mean_per_trial": 1251.33,
+    "tokens_per_correct_trial": 1251.33,
+    "prompt_token_share": 0.9725,
+    "list_cost_usd": 0.003512,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6084.75,
+    "latency_ms_p50": 5879.5,
+    "latency_ms_p95": 7579.85,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 14801,
+      "completion_tokens": 730,
+      "total_tokens": 15531,
+      "latency_mean_ms": 5505.5833
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 14405,
+      "completion_tokens": 96,
+      "total_tokens": 14501,
+      "latency_mean_ms": 6663.9167
+     }
+    }
+   }
+  },
+  "P1": {
+   "trials": 24,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": 1.0,
+   "accuracy_formation_block1": 1.0,
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "accuracy_transfer": null,
+   "counts": {
+    "all": {
+     "correct": 24,
+     "n": 24
+    },
+    "formation": {
+     "correct": 16,
+     "n": 16
+    },
+    "formation_block1": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation_block2": {
+     "correct": 8,
+     "n": 8
+    },
+    "heldout": {
+     "correct": 8,
+     "n": 8
+    },
+    "transfer": {
+     "correct": 0,
+     "n": 0
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 6.25,
+   "message_bytes_p50": 6.0,
+   "message_bytes_p95": 7.0,
+   "unique_valid_messages": 16,
+   "formation_state_repeat_agreement": 1.0,
+   "formation_state_repeat_states": 8,
+   "formation_message_to_state_purity": 1.0,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.3413,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0211
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": 1.0,
+    "heldout": 1.0,
+    "transfer": null,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "P",
+   "economics": {
+    "calls": 48,
+    "trials": 24,
+    "correct": 24,
+    "prompt_tokens": 30055,
+    "completion_tokens": 1162,
+    "total_tokens": 31217,
+    "reasoning_tokens": 958,
+    "cached_tokens": 9984,
+    "prompt_tokens_mean_per_call": 626.15,
+    "total_tokens_mean_per_trial": 1300.71,
+    "tokens_per_correct_trial": 1300.71,
+    "prompt_token_share": 0.9628,
+    "list_cost_usd": 0.003728,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 5951.5417,
+    "latency_ms_p50": 5726.0,
+    "latency_ms_p95": 6915.4,
+    "by_role": {
+     "sender": {
+      "calls": 24,
+      "prompt_tokens": 15280,
+      "completion_tokens": 1066,
+      "total_tokens": 16346,
+      "latency_mean_ms": 5541.0833
+     },
+     "receiver": {
+      "calls": 24,
+      "prompt_tokens": 14775,
+      "completion_tokens": 96,
+      "total_tokens": 14871,
+      "latency_mean_ms": 6362.0
+     }
+    }
+   }
+  },
+  "T0": {
+   "trials": 8,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": null,
+   "accuracy_formation_block1": null,
+   "accuracy_formation_block2": null,
+   "accuracy_heldout": null,
+   "accuracy_transfer": 1.0,
+   "counts": {
+    "all": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation": {
+     "correct": 0,
+     "n": 0
+    },
+    "formation_block1": {
+     "correct": 0,
+     "n": 0
+    },
+    "formation_block2": {
+     "correct": 0,
+     "n": 0
+    },
+    "heldout": {
+     "correct": 0,
+     "n": 0
+    },
+    "transfer": {
+     "correct": 8,
+     "n": 8
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 7.25,
+   "message_bytes_p50": 7.5,
+   "message_bytes_p95": 8.0,
+   "unique_valid_messages": 8,
+   "formation_state_repeat_agreement": null,
+   "formation_state_repeat_states": 0,
+   "formation_message_to_state_purity": null,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.3312,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": null,
+    "heldout": null,
+    "transfer": 1.0,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "E",
+   "economics": {
+    "calls": 16,
+    "trials": 8,
+    "correct": 8,
+    "prompt_tokens": 11483,
+    "completion_tokens": 1009,
+    "total_tokens": 12492,
+    "reasoning_tokens": 933,
+    "cached_tokens": 7680,
+    "prompt_tokens_mean_per_call": 717.69,
+    "total_tokens_mean_per_trial": 1561.5,
+    "tokens_per_correct_trial": 1561.5,
+    "prompt_token_share": 0.9192,
+    "list_cost_usd": 0.00111,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6019.3125,
+    "latency_ms_p50": 5902.0,
+    "latency_ms_p95": 6928.75,
+    "by_role": {
+     "sender": {
+      "calls": 8,
+      "prompt_tokens": 8783,
+      "completion_tokens": 327,
+      "total_tokens": 9110,
+      "latency_mean_ms": 5462.75
+     },
+     "receiver": {
+      "calls": 8,
+      "prompt_tokens": 2700,
+      "completion_tokens": 682,
+      "total_tokens": 3382,
+      "latency_mean_ms": 6575.875
+     }
+    }
+   }
+  },
+  "T1": {
+   "trials": 8,
+   "accuracy_overall": 1.0,
+   "accuracy_formation": null,
+   "accuracy_formation_block1": null,
+   "accuracy_formation_block2": null,
+   "accuracy_heldout": null,
+   "accuracy_transfer": 1.0,
+   "counts": {
+    "all": {
+     "correct": 8,
+     "n": 8
+    },
+    "formation": {
+     "correct": 0,
+     "n": 0
+    },
+    "formation_block1": {
+     "correct": 0,
+     "n": 0
+    },
+    "formation_block2": {
+     "correct": 0,
+     "n": 0
+    },
+    "heldout": {
+     "correct": 0,
+     "n": 0
+    },
+    "transfer": {
+     "correct": 8,
+     "n": 8
+    }
+   },
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "blocked_messages": 0,
+   "blocked_reasons": [],
+   "decode_errors": 0,
+   "message_bytes_mean": 7.25,
+   "message_bytes_p50": 7.5,
+   "message_bytes_p95": 8.0,
+   "unique_valid_messages": 8,
+   "formation_state_repeat_agreement": null,
+   "formation_state_repeat_states": 0,
+   "formation_message_to_state_purity": null,
+   "compositionality_probe": {
+    "shared_attribute_pairs": 8,
+    "shared_attribute_mean_bigram_jaccard": 0.3312,
+    "different_attribute_pairs": 20,
+    "different_attribute_mean_bigram_jaccard": 0.0
+   },
+   "semantic_fidelity": {
+    "all": 1.0,
+    "formation_last8": null,
+    "heldout": null,
+    "transfer": 1.0,
+    "note": "fidelity = receiver parsed state identical to sender's true state"
+   },
+   "arm": "E",
+   "economics": {
+    "calls": 16,
+    "trials": 8,
+    "correct": 8,
+    "prompt_tokens": 17918,
+    "completion_tokens": 1049,
+    "total_tokens": 18967,
+    "reasoning_tokens": 970,
+    "cached_tokens": 7168,
+    "prompt_tokens_mean_per_call": 1119.88,
+    "total_tokens_mean_per_trial": 2370.88,
+    "tokens_per_correct_trial": 2370.88,
+    "prompt_token_share": 0.9447,
+    "list_cost_usd": 0.002167,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6050.375,
+    "latency_ms_p50": 6030.0,
+    "latency_ms_p95": 6967.5,
+    "by_role": {
+     "sender": {
+      "calls": 8,
+      "prompt_tokens": 8783,
+      "completion_tokens": 304,
+      "total_tokens": 9087,
+      "latency_mean_ms": 5533.375
+     },
+     "receiver": {
+      "calls": 8,
+      "prompt_tokens": 9135,
+      "completion_tokens": 745,
+      "total_tokens": 9880,
+      "latency_mean_ms": 6567.375
+     }
+    }
+   }
+  }
+ },
+ "emergent_pooled": {
+  "trials": 72,
+  "accuracy_overall": 0.9722,
+  "accuracy_formation": 0.9792,
+  "accuracy_formation_block1": 0.9583,
+  "accuracy_formation_block2": 1.0,
+  "accuracy_heldout": 0.9583,
+  "accuracy_transfer": null,
+  "counts": {
+   "all": {
+    "correct": 70,
+    "n": 72
+   },
+   "formation": {
+    "correct": 47,
+    "n": 48
+   },
+   "formation_block1": {
+    "correct": 23,
+    "n": 24
+   },
+   "formation_block2": {
+    "correct": 24,
+    "n": 24
+   },
+   "heldout": {
+    "correct": 23,
+    "n": 24
+   },
+   "transfer": {
+    "correct": 0,
+    "n": 0
+   }
+  },
+  "chance_floor": 0.0625,
+  "sender_format_valid_rate": 1.0,
+  "blocked_messages": 0,
+  "blocked_reasons": [],
+  "decode_errors": 0,
+  "message_bytes_mean": 6.5694,
+  "message_bytes_p50": 7.0,
+  "message_bytes_p95": 8.0,
+  "unique_valid_messages": 46,
+  "formation_state_repeat_agreement": null,
+  "formation_state_repeat_states": 0,
+  "formation_message_to_state_purity": null,
+  "compositionality_probe": null,
+  "non_poolable_fields": [
+   "formation_state_repeat_agreement",
+   "formation_message_to_state_purity",
+   "compositionality_probe"
+  ],
+  "semantic_fidelity": {
+   "all": 0.9722,
+   "formation_last8": 1.0,
+   "heldout": 0.9583,
+   "transfer": null,
+   "note": "fidelity = receiver parsed state identical to sender's true state"
+  },
+  "economics": {
+   "calls": 144,
+   "trials": 72,
+   "correct": 70,
+   "prompt_tokens": 90032,
+   "completion_tokens": 43917,
+   "total_tokens": 133949,
+   "reasoning_tokens": 43285,
+   "cached_tokens": 20992,
+   "prompt_tokens_mean_per_call": 625.22,
+   "total_tokens_mean_per_trial": 1860.4,
+   "tokens_per_correct_trial": 1913.56,
+   "prompt_token_share": 0.6721,
+   "list_cost_usd": 0.03104,
+   "billed_cost_usd": 0.0,
+   "cost_bases": [
+    "go"
+   ],
+   "latency_ms_mean": 9248.1528,
+   "latency_ms_p50": 6095.5,
+   "latency_ms_p95": 26681.2,
+   "by_role": {
+    "sender": {
+     "calls": 72,
+     "prompt_tokens": 45116,
+     "completion_tokens": 41947,
+     "total_tokens": 87063,
+     "latency_mean_ms": 11789.2639
+    },
+    "receiver": {
+     "calls": 72,
+     "prompt_tokens": 44916,
+     "completion_tokens": 1970,
+     "total_tokens": 46886,
+     "latency_mean_ms": 6707.0417
+    }
+   }
+  }
+ },
+ "transfer": {
+  "T1": {
+   "correct": 8,
+   "trials": 8,
+   "accuracy": 1.0,
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "message_bytes_mean": 7.25,
+   "unique_valid_messages": 8,
+   "economics": {
+    "calls": 16,
+    "trials": 8,
+    "correct": 8,
+    "prompt_tokens": 17918,
+    "completion_tokens": 1049,
+    "total_tokens": 18967,
+    "reasoning_tokens": 970,
+    "cached_tokens": 7168,
+    "prompt_tokens_mean_per_call": 1119.88,
+    "total_tokens_mean_per_trial": 2370.88,
+    "tokens_per_correct_trial": 2370.88,
+    "prompt_token_share": 0.9447,
+    "list_cost_usd": 0.002167,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6050.375,
+    "latency_ms_p50": 6030.0,
+    "latency_ms_p95": 6967.5,
+    "by_role": {
+     "sender": {
+      "calls": 8,
+      "prompt_tokens": 8783,
+      "completion_tokens": 304,
+      "total_tokens": 9087,
+      "latency_mean_ms": 5533.375
+     },
+     "receiver": {
+      "calls": 8,
+      "prompt_tokens": 9135,
+      "completion_tokens": 745,
+      "total_tokens": 9880,
+      "latency_mean_ms": 6567.375
+     }
+    }
+   }
+  },
+  "T0": {
+   "correct": 8,
+   "trials": 8,
+   "accuracy": 1.0,
+   "chance_floor": 0.0625,
+   "sender_format_valid_rate": 1.0,
+   "message_bytes_mean": 7.25,
+   "unique_valid_messages": 8,
+   "economics": {
+    "calls": 16,
+    "trials": 8,
+    "correct": 8,
+    "prompt_tokens": 11483,
+    "completion_tokens": 1009,
+    "total_tokens": 12492,
+    "reasoning_tokens": 933,
+    "cached_tokens": 7680,
+    "prompt_tokens_mean_per_call": 717.69,
+    "total_tokens_mean_per_trial": 1561.5,
+    "tokens_per_correct_trial": 1561.5,
+    "prompt_token_share": 0.9192,
+    "list_cost_usd": 0.00111,
+    "billed_cost_usd": 0.0,
+    "cost_bases": [
+     "go"
+    ],
+    "latency_ms_mean": 6019.3125,
+    "latency_ms_p50": 5902.0,
+    "latency_ms_p95": 6928.75,
+    "by_role": {
+     "sender": {
+      "calls": 8,
+      "prompt_tokens": 8783,
+      "completion_tokens": 327,
+      "total_tokens": 9110,
+      "latency_mean_ms": 5462.75
+     },
+     "receiver": {
+      "calls": 8,
+      "prompt_tokens": 2700,
+      "completion_tokens": 682,
+      "total_tokens": 3382,
+      "latency_mean_ms": 6575.875
+     }
+    }
+   }
+  }
+ },
+ "controls_table": {
+  "C1": {
+   "arm": "C",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "message_bytes_mean": 2.0,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 32230,
+   "list_cost_usd": 0.003924
+  },
+  "E1": {
+   "arm": "E",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "message_bytes_mean": 7.4167,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 31737,
+   "list_cost_usd": 0.004271
+  },
+  "E2": {
+   "arm": "E",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "message_bytes_mean": 6.0,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 30320,
+   "list_cost_usd": 0.003367
+  },
+  "E3": {
+   "arm": "E",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 0.875,
+   "message_bytes_mean": 6.2917,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 71892,
+   "list_cost_usd": 0.023402
+  },
+  "N1": {
+   "arm": "N",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "message_bytes_mean": 12.25,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 30032,
+   "list_cost_usd": 0.003512
+  },
+  "P1": {
+   "arm": "P",
+   "accuracy_formation_block2": 1.0,
+   "accuracy_heldout": 1.0,
+   "message_bytes_mean": 6.25,
+   "sender_format_valid_rate": 1.0,
+   "total_tokens": 31217,
+   "list_cost_usd": 0.003728
+  }
+ }
+}

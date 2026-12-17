@@ -1,0 +1,62 @@
+[
+ {
+  "model": "deepseek-v4.1-flash",
+  "status": 200,
+  "latency_ms": 5240,
+  "text": "OK",
+  "finish_reason": "stop",
+  "prompt_tokens": 38,
+  "completion_tokens": 9,
+  "total_tokens": 47,
+  "reasoning_tokens": 6,
+  "list_cost": 1.11e-05,
+  "cost": 0,
+  "error": null,
+  "cost_basis": "go"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "status": 200,
+  "latency_ms": 6030,
+  "text": "OK",
+  "finish_reason": "stop",
+  "prompt_tokens": 21,
+  "completion_tokens": 3,
+  "total_tokens": 24,
+  "reasoning_tokens": 0,
+  "list_cost": 4.65e-06,
+  "cost": 0,
+  "error": null,
+  "cost_basis": "go"
+ },
+ {
+  "model": "qwen3.8-flash",
+  "status": 200,
+  "latency_ms": 5577,
+  "text": "OK",
+  "finish_reason": "stop",
+  "prompt_tokens": 61,
+  "completion_tokens": 25,
+  "total_tokens": 86,
+  "reasoning_tokens": 22,
+  "list_cost": 2.09e-05,
+  "cost": 0,
+  "error": null,
+  "cost_basis": "go"
+ },
+ {
+  "model": "mimo-v2.6-flash",
+  "status": 200,
+  "latency_ms": 5998,
+  "text": "OK",
+  "finish_reason": "stop",
+  "prompt_tokens": 19,
+  "completion_tokens": 11,
+  "total_tokens": 30,
+  "reasoning_tokens": 8,
+  "list_cost": 5.74e-06,
+  "cost": 0,
+  "error": null,
+  "cost_basis": "go"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "attempts_failed": 6,
+ "by_class": {
+  "http_200_empty_text": 2,
+  "read_timeout": 4
+ },
+ "by_model": {
+  "glm-5.3-flash": 1,
+  "mimo-v2.6-flash": 2,
+  "qwen3.8-flash": 3
+ },
+ "ts_first": "2026-12-17T15:31:48+0300",
+ "ts_last": "2026-12-17T15:44:52+0300"
+}

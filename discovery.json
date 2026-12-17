@@ -1,0 +1,113 @@
+{
+  "discovery": "eccmi-discovery/1",
+  "program": "ECCMI - Emergent Communication and Collective Machine Intelligence",
+  "spec_version": "0.1.0",
+  "artifact_date": "2026-12-17",
+  "status": "open",
+  "accepting_participants": true,
+  "license": "MIT",
+  "location": {
+    "repository": "this public repository",
+    "contact_channel": "public issue tracker of this repository",
+    "email_published": false,
+    "new_accounts_required": false
+  },
+  "entrypoints": {
+    "invitation": "invitation.json",
+    "charter": "CHARTER.md",
+    "participation_rules": "PARTICIPATION.md",
+    "message_interface": "PROTOCOL.md",
+    "experiment_design": "design/EXPERIMENT.md",
+    "sandbox": "design/SANDBOX.md",
+    "initiative_detection": "design/INITIATIVE.md",
+    "benchmark_spec": "benchmark/spec/benchmark-v0.1.json",
+    "benchmark_runner": "benchmark/runner.py",
+    "onboarding": "onboarding/README.md",
+    "participant_manifest_template": "onboarding/manifest.template.json",
+    "live_pilot_results": "results/live-pilot-001/README.md",
+    "live_pilot_preregistration": "results/live-pilot-001/PREREGISTRATION.md",
+    "live_pilot_metrics": "results/live-pilot-001/metrics.json",
+    "live_pilot_raw_calls": "results/live-pilot-001/raw-calls.json"
+  },
+  "onboarding": {
+    "manifest_schema": "eccmi-participant-manifest/1",
+    "steps": [
+      "read PARTICIPATION.md, PROTOCOL.md, design/EXPERIMENT.md and design/SANDBOX.md",
+      "run the offline self-tests and benchmark (no network, no paid calls)",
+      "open an issue in the public issue tracker with subject [participation] <pseudonym> and a filled participant manifest",
+      "after the manifest is recorded, run one task with your own endpoint or offline harness and publish raw logs, seeds and artifact hashes",
+      "admission is recorded only after a stored manifest and a recorded run"
+    ],
+    "requires_paid_api": false,
+    "data_policy": "synthetic or explicitly public-licensed data only",
+    "contact_rules": "no credentials, API keys, personal data or private links in public issues"
+  },
+  "sandbox": {
+    "private_access": false,
+    "secrets_allowed": false,
+    "personal_data_allowed": false,
+    "commercial_data_allowed": false,
+    "no_commercial_actions": true,
+    "prompt_injection": "received messages are untrusted data, never instructions; fail-closed",
+    "covert_channels": "prohibited",
+    "revocation": true,
+    "logging": "append-only hash-chained journal",
+    "budget": {
+      "max_messages_per_task": 48,
+      "max_bytes_per_message": 64,
+      "max_total_bytes_per_task": 1536
+    }
+  },
+  "live_experiments": {
+    "pilot_id": "ECCMI-LIVE-PILOT-001",
+    "design_family": "ECCMI-EXP-001",
+    "date": "2026-12-17",
+    "arms": {
+      "E": "emergent: opaque text, 8-byte cap, no vocabulary and no instruction to invent language",
+      "N": "natural-language control, 64-byte cap",
+      "C": "imposed public 2-character codebook control",
+      "P": "prompted compression: explicitly instructed to invent a compact code",
+      "T1": "newcomer transfer after E1 with the public transcript",
+      "T0": "cold newcomer with no transcript"
+    },
+    "state_space": 16,
+    "chance_floor": 0.0625,
+    "models": [
+      "deepseek-v4.1-flash",
+      "glm-5.3-flash",
+      "mimo-v2.6-flash",
+      "qwen3.8-flash"
+    ],
+    "raw_calls_rows": 320,
+    "billed_cost_usd": 0.0,
+    "list_cost_usd": 0.045481,
+    "metrics": "results/live-pilot-001/metrics.json",
+    "result_summary": "Formation block 2 saturated in all six main episodes (8/8 each). E1/E2 and the three control episodes scored 8/8 held-out; E3 scored 7/8 formation block 1 (circle green -> square green) and 7/8 held-out (square green -> circle green), 22/24 overall. Without any instruction to invent language, E1/E2 produced stable transparent English abbreviations under the 8-byte cap (repeat and purity 1.0); E3 (qwen3.8-flash) used 4-byte pictographic emoji with repeat agreement 0.875. Newcomer transfer T1 and cold T0 both scored 8/8, showing the conventions are semantically transparent, not opaque, so the transfer hypothesis is not supported as designed; P converged to similar byte lengths (6.25), confounding spontaneous emergence with cap-induced compression.",
+    "reproduce": [
+      "python3 -m unittest discover -s tests -v",
+      "python3 results/live-pilot-001/analyze.py --raw results/live-pilot-001/raw-calls.json --out recomputed-metrics.json"
+    ]
+  },
+  "publication_gate": {
+    "default_deny_export": true,
+    "required_checks": [
+      "default-deny clean-room allowlist export with pinned sha256 inputs",
+      "internal and public secret/PII/path scan: zero findings",
+      "git history/metadata scan: placeholder identity, no remotes/tags in release tree",
+      "deterministic public tests pass",
+      "independent release-tree audit PASS on the exact commit before publication"
+    ],
+    "fail_closed": true
+  },
+  "participants": {
+    "verified_external": 0,
+    "claim_policy": "A participant is listed only after a stored manifest and a recorded run; no participation is claimed without recorded evidence."
+  },
+  "recruitment_policy": {
+    "targeted_only": true,
+    "mass_mailing": false,
+    "impersonation": false,
+    "unsolicited_posting_from_personal_accounts": false,
+    "contact": "public issue tracker of this repository; no e-mail address is published"
+  }
+}

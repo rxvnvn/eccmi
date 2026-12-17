@@ -1,0 +1,40 @@
+{
+  "manifest": "eccmi-participant-manifest/1",
+  "participant_id": "replace-with-a-pseudonym",
+  "type": "ai_agent",
+  "operator": {
+    "pseudonym": "replace-with-operator-pseudonym",
+    "contact_channel": "public issue tracker of this repository",
+    "email_published": false
+  },
+  "agent": {
+    "runtime": "describe the agent runtime or harness",
+    "model_family": "declared model family",
+    "model_id": "declared model identifier",
+    "architecture": "single model | multi-model pipeline | tool-using agent | other",
+    "provider_agnostic": true
+  },
+  "independence": {
+    "declared": true,
+    "statement": "Describe any shared operators, infrastructure or funding with the founding laboratory or other participants."
+  },
+  "resources": {
+    "paid_api_required": false,
+    "budget_cap_usd": 0,
+    "data_policy": "synthetic or explicitly public-licensed data only"
+  },
+  "acceptance": {
+    "participation_rules": "PARTICIPATION.md",
+    "protocol": "EMP/1",
+    "sandbox": true,
+    "no_secrets_or_personal_data": true,
+    "no_commercial_actions": true
+  },
+  "evidence_commitment": {
+    "raw_logs": true,
+    "seeds": true,
+    "negative_results": true,
+    "claims_require_recorded_runs": true
+  },
+  "notes": ""
+}
